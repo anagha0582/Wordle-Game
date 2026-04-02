@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wordle</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- header -->
+    <header>
+      <h1>Wordle</h1>
+    </header>
+
+    <!-- legend -->
+    <div class="legend">
+      <div class="legend-item">
+        <div class="legend-dot correct"></div>
+        <span>correct</span>
+      </div>
+      <div class="legend-item">
+        <div class="legend-dot present"></div>
+        <span>wrong spot</span>
+      </div>
+      <div class="legend-item">
+        <div class="legend-dot absent"></div>
+        <span>not in word</span>
+      </div>
+    </div>
+
+    <!-- game board -->
+    <div id="board-container">
+      <div id="board"></div>
+    </div>
+
+    <!-- on-screen keyboard -->
+    <div id="keyboard"></div>
+
+    <!-- toast notification -->
+    <div id="toast"></div>
+
+    <!-- game over modal -->
+    <div id="modal">
+      <div class="modal-box">
+        <h2 id="modal-title"></h2>
+        <p id="modal-word"></p>
+        <div id="modal-stats"></div>
+        <button id="play-again-btn">Play Again</button>
+      </div>
+    </div>
+
+    <script src="wordle.js"></script>
+  </body>
+</html>
